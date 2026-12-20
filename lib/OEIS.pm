@@ -9,6 +9,8 @@ use experimental 'signatures';
 
 use LWP::Simple;
 
+$LWP::Simple::ua->agent('Mozilla/5.0 (compatible; OEIS.pm)');
+
 our $VERSION = '2021041201';
 
 use Exporter ();
